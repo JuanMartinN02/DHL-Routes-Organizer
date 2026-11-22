@@ -2,7 +2,7 @@
 
 Web app for DHL Operations to manage delivery **routes** and **locations**. Scan a waybill barcode and it instantly shows which location and route the package belongs to.
 
-Built as a TSU thesis project in Systems Engineering.
+Proof of concept
 
 ## Features
 
